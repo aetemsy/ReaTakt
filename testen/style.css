@@ -1,0 +1,23 @@
+:root{--bg:#f7faff;--card:#e9edf2;--text:#15181c;--muted:#4a5159;--primary:#22638a;--red:#c1001b;--red-soft:#ffdad6;--green:#006d2c;--green-soft:#c8f0cc;--violet:#8b00e6;--violet-soft:#f0dcff;--orange:#8f4c00;--orange-soft:#ffdcc2;color-scheme:light dark}
+@media(prefers-color-scheme:dark){:root{--bg:#101418;--card:#1e242a;--text:#e6eaef;--muted:#b3bcc5;--primary:#92cdf6;--red:#d6162d;--red-soft:#5a1118;--green-soft:#0c4a22;--violet-soft:#3f1561;--orange-soft:#52300a}.button,button{color:#0b1b26}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:1.06rem/1.55 ui-rounded,"SF Pro Rounded","Google Sans Flex","Google Sans",Nunito,system-ui,sans-serif}
+main{max-width:1000px;margin:auto;padding:clamp(20px,4vw,48px)}
+h1{font-size:clamp(2rem,5vw,3.2rem);line-height:1.1;margin:.3em 0}h2{margin-top:2em}h3{margin:0 0 .3em}
+a{color:var(--primary)}
+.lead{font-size:1.25rem;max-width:42em}
+.note{background:var(--orange-soft);border-radius:20px;padding:16px 20px}
+.card{background:var(--card);border-radius:28px;padding:24px;margin:16px 0}
+.button,button{display:inline-block;border:0;border-radius:24px;background:var(--primary);color:#fff;font:inherit;font-weight:700;padding:14px 24px;margin:4px 8px 4px 0;text-decoration:none;cursor:pointer;min-height:48px;transition:border-radius .2s}
+button:active,.button:active{border-radius:12px}
+.plain{background:transparent;color:var(--primary);outline:2px solid currentColor;outline-offset:-2px;padding:10px 16px}
+:focus-visible{outline:3px solid var(--violet);outline-offset:2px}
+label{display:block;margin:14px 0;font-weight:600}
+input:not([type=checkbox]),textarea,select{display:block;width:100%;margin-top:6px;padding:14px;border:2px solid var(--muted);border-radius:16px;font:inherit;background:var(--bg);color:var(--text)}
+.check{display:flex;gap:12px;font-weight:400}.check input{width:24px;height:24px;flex:none}
+.trap{position:absolute;left:-9999px}
+.shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px}.shots img{width:100%;border-radius:18px;border:1px solid var(--card)}
+#status,.error{color:var(--red);font-weight:700}
+footer{margin-top:4em;color:var(--muted)}
+.good{background:var(--green-soft)}.bad{background:var(--red-soft)}#result h2{margin-top:0}
+.card h2:first-child{margin-top:0}

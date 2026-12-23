@@ -1,1 +1,39 @@
 # ReaTakt
+
+Tablet-App für das Reanimationsteam. Sie gibt den Takt vor, sagt den nächsten Schritt an und schreibt das Protokoll mit.
+
+**[Im Browser testen](https://aetemsy.github.io/ReaTakt/testen/)** · **[Zugang beantragen](https://github.com/aetemsy/ReaTakt/issues/new?title=Zugang%20beantragen)**
+
+> Kein zugelassenes Medizinprodukt (keine CE-Kennzeichnung). Derzeit nur für Übung und Simulation.
+
+![Laufende Kompression mit Zeit bis zur nächsten Analyse](bilder/kompressionen.png)
+
+## Was die App macht
+
+- Metronom und deutsche Ansagen
+- Erinnert an Rhythmusanalyse, Adrenalin und Amiodaron oder Lidocain nach den ERC-Leitlinien 2025
+- Ein Tipp je Maßnahme, die Uhrzeit kommt von selbst dazu
+- Erwachsene und Kinder, Dosis nach Gewicht
+- Zusammenfassung als PDF speichern, drucken oder ohne Personenbezug teilen
+
+| Start | Rhythmus wählen | Zusammenfassung |
+|---|---|---|
+| ![Startseite](bilder/start.png) | ![Rhythmusauswahl](bilder/rhythmus.png) | ![Zusammenfassung](bilder/zusammenfassung.png) |
+
+## Für Kliniken
+
+- **Fallnummer statt Name:** Die App liest vom Patientenetikett nur die Fallnummer. Sie steht mit Strichcode auf jeder Seite.
+- **Änderungen fallen auf:** PDF-Dateien sind digital signiert. Das Zertifikat nennt die eingetragene Person und das Tablet.
+- **Ärztliche Freigabe:** Die verantwortliche Person der Klinik prüft die Vorgaben und gibt sie für alle Tablets frei.
+- **Ohne Internet möglich:** Es gibt eine Variante ohne Netzwerkzugriff für die Verteilung durch die Klinik-IT.
+
+## Zugang
+
+Die App läuft auf Android-Tablets ab Android 9 und braucht eine Jahreslizenz.
+[Anfrage stellen](https://github.com/aetemsy/ReaTakt/issues/new?title=Zugang%20beantragen). **Anfragen dort sind öffentlich:**
+keine Telefonnummern, E-Mail-Adressen oder Patientendaten eintragen.
+
+## Rechte
+
+Alle Rechte vorbehalten. Dieses Repository enthält Bilder, Informationen und die Browser-Vorführung, nicht den Quellcode der
+App. Nichts davon darf ohne Erlaubnis kopiert, verändert oder verkauft werden.
