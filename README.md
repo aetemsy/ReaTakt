@@ -2,7 +2,7 @@
 
 Tablet-App für das Reanimationsteam. Sie gibt den Takt vor, sagt den nächsten Schritt an und schreibt das Protokoll mit.
 
-**[Im Browser testen](https://reatakt.amirr-cmd.workers.dev/testen)** · **[Zugang beantragen](https://github.com/aetemsy/ReaTakt/issues/new?title=Zugang%20beantragen)**
+**[Im Browser testen](https://reatakt.sycore.dev/testen)** · **[Zugang beantragen](https://github.com/aetemsy/ReaTakt/issues/new?title=Zugang%20beantragen)**
 
 > Kein zugelassenes Medizinprodukt (keine CE-Kennzeichnung). Derzeit nur für Übung und Simulation.
 
