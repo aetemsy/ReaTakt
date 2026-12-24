@@ -30,6 +30,7 @@ Weitere Medikamente, geordnet nach Ursache, mit Dosisvorschlag nach ERC 2025 ode
 - **Fallnummer statt Name:** Die App liest vom Patientenetikett nur die Fallnummer. Sie steht mit Strichcode auf jeder Seite.
 - **Änderungen fallen auf:** PDF-Dateien sind digital signiert. Das Zertifikat nennt die eingetragene Person und das Tablet.
 - **Ärztliche Freigabe:** Die verantwortliche Person der Klinik prüft die Vorgaben und gibt sie für alle Tablets frei.
+- **[Klinik-Konto](https://reatakt.sycore.dev/konto):** Tablets benennen und sperren, Lizenzen einlösen, App laden. Anmeldung mit Passkey, ohne Passwort.
 - **Ohne Internet möglich:** Es gibt eine Variante ohne Netzwerkzugriff für die Verteilung durch die Klinik-IT.
 
 ## Zugang
