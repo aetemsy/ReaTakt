@@ -13,7 +13,8 @@ Tablet-App für das Reanimationsteam. Sie gibt den Takt vor, sagt den nächsten 
 - Metronom und deutsche Ansagen
 - Erinnert an Rhythmusanalyse, Adrenalin und Amiodaron oder Lidocain nach den ERC-Leitlinien 2025
 - Ein Tipp je Maßnahme, die Uhrzeit kommt von selbst dazu
-- Erwachsene und Kinder, Dosis nach Gewicht
+- 4 H / 4 T, Sonografie, Atemweg, Zugänge und weitere Medikamente mit Dosisvorschlag oder eigener Dosis
+- Erwachsene und Kinder, bei Kindern mit Dosis nach Gewicht
 - Zusammenfassung als PDF speichern, drucken oder ohne Personenbezug teilen
 
 | Start | Rhythmus wählen | Zusammenfassung |
@@ -33,7 +34,8 @@ Weitere Medikamente, geordnet nach Ursache, mit Dosisvorschlag nach ERC 2025 ode
 
 ## Zugang
 
-Die App läuft auf Android-Tablets ab Android 9 und braucht eine Jahreslizenz.
+Die App läuft auf Android-Tablets ab Android 9 und braucht eine Lizenz. Die Laufzeit ist wählbar und lässt
+sich verlängern.
 [Anfrage stellen](https://github.com/aetemsy/ReaTakt/issues/new?title=Zugang%20beantragen). **Anfragen dort sind öffentlich:**
 keine Telefonnummern, E-Mail-Adressen oder Patientendaten eintragen.
 
