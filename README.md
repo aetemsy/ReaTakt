@@ -1,12 +1,14 @@
 # ReaTakt
 
-Tablet-App für das Reanimationsteam. Sie gibt den Takt vor, sagt den nächsten Schritt an und schreibt das Protokoll mit.
+Tablet-App für Reanimationstraining. Sie gibt den Takt vor, sagt den nächsten Schritt an und schreibt das Protokoll mit.
 
 **[Im Browser testen](https://reatakt.sycore.dev/testen)** · **[Zugang beantragen](https://reatakt.sycore.dev/zugang)**
 
 > Kein zugelassenes Medizinprodukt (keine CE-Kennzeichnung). Derzeit nur für Übung und Simulation.
 
-![Laufende Kompression mit Zeit bis zur nächsten Analyse](bilder/kompressionen.png)
+[![Kurzer Film: Takt, Ansagen und Medikamente in der App](bilder/video-vorschau.gif)](https://reatakt.sycore.dev/bilder/reatakt.mp4)
+
+[Video mit Ton ansehen](https://reatakt.sycore.dev/bilder/reatakt.mp4) (28 Sekunden)
 
 ## Was die App macht
 
