@@ -2,7 +2,7 @@
 
 Tablet-App für das Reanimationsteam. Sie gibt den Takt vor, sagt den nächsten Schritt an und schreibt das Protokoll mit.
 
-**[Im Browser testen](https://reatakt.sycore.dev/testen)** · **[Zugang beantragen](https://github.com/aetemsy/ReaTakt/issues/new?title=Zugang%20beantragen)**
+**[Im Browser testen](https://reatakt.sycore.dev/testen)** · **[Zugang beantragen](https://reatakt.sycore.dev/zugang)**
 
 > Kein zugelassenes Medizinprodukt (keine CE-Kennzeichnung). Derzeit nur für Übung und Simulation.
 
@@ -37,10 +37,11 @@ Weitere Medikamente, geordnet nach Ursache, mit Dosisvorschlag nach ERC 2025 ode
 
 Die App läuft auf Android-Tablets ab Android 9 und braucht eine Lizenz. Die Laufzeit ist wählbar und lässt
 sich verlängern.
-[Anfrage stellen](https://github.com/aetemsy/ReaTakt/issues/new?title=Zugang%20beantragen). **Anfragen dort sind öffentlich:**
-keine Telefonnummern, E-Mail-Adressen oder Patientendaten eintragen.
+[Zugang beantragen](https://reatakt.sycore.dev/zugang). Bitte keine Patientendaten eintragen.
 
 ## Rechte
 
 Alle Rechte vorbehalten. Dieses Repository enthält Bilder und Informationen, nicht den Quellcode der
 App. Nichts davon darf ohne Erlaubnis kopiert, verändert oder verkauft werden.
+
+[Impressum](https://reatakt.sycore.dev/impressum) · [Datenschutz](https://reatakt.sycore.dev/datenschutz)
