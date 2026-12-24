@@ -20,6 +20,10 @@ Tablet-App für das Reanimationsteam. Sie gibt den Takt vor, sagt den nächsten 
 |---|---|---|
 | ![Startseite](bilder/start.png) | ![Rhythmusauswahl](bilder/rhythmus.png) | ![Zusammenfassung](bilder/zusammenfassung.png) |
 
+Weitere Medikamente, geordnet nach Ursache, mit Dosisvorschlag nach ERC 2025 oder eigener Eingabe:
+
+![Weitere Medikamente](bilder/medikamente.png)
+
 ## Für Kliniken
 
 - **Fallnummer statt Name:** Die App liest vom Patientenetikett nur die Fallnummer. Sie steht mit Strichcode auf jeder Seite.
